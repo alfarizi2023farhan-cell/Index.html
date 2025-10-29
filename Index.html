@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Card Keren</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      font-family: "Poppins", sans-serif;
+    }
+
+    .card {
+      position: relative;
+      width: 300px;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card .content {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card .content h2 {
+      margin: 10px 0 5px;
+      font-size: 1.5em;
+      color: #333;
+    }
+
+    .card .content p {
+      color: #666;
+      font-size: 0.9em;
+    }
+
+    .card .content .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #667eea;
+      color: #fff;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .card .content .btn:hover {
+      background: #764ba2;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2NPvQpul2v5JfbWQcn-ZpJZidE8eqS7uuBQ&s" alt="Anime Gojo">
+    <div class="content">
+      <p>PROFIL CARD</p>
+      <h2>M. Farhan alfarizi </h2>
+      <a href="#" class="btn">Follow my ig : alfrizifrhn</a>
+    </div>
+  </div>
+
+</body>
+</html>
